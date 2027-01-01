@@ -11,7 +11,7 @@ Live Link: [fusionspace.netlify.app](https://fusionspace.netlify.app)
 - Developed Using React, Javascript
 - State management with Context API
 - API Calls using Axios
-- Authentication with login/register funcationality
+- Authentication with login/register functionality
 - UI state handling (loading, error, success)
 
 **Backend**
